@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/all.min.css" rel="stylesheet">
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <style>
+        body {
+            font-family:'Poppins',sans-serif;
+            background: linear-gradient(to right, #e9f2ff, #f8f9fc);
+            margin:0;
+        }
+        /* Navbar */
+        nav {
+            background-color:#4b4ac7;
+        }
+        nav a {
+            color:white;
+            font-weight:500;
+            transition:0.3s;
+        }
+        nav a:hover, nav a.active {
+            color:#ffd600;
+        }
+        /* Distinct color for teacher login link */
+        .teacher-link {
+            background-color:#3b3ab0;
+            padding:5px 10px;
+            border-radius:5px;
+        }
+        .teacher-link:hover {
+            background-color:#2c2ca0;
+            color:#ffd600;
+        }
+        /* Hero Section */
+        .hero {
+            text-align:center;
+            padding:130px 20px 40px 20px;
+            background: linear-gradient(to right, #4b4ac7, #3b3ab0);
+            color:white;
+            height:60vh;
+        }
+        .hero h1 {
+            font-size:2.5rem;
+            font-weight:700;
+        }
+        .hero p {
+            font-size:1.1rem;
+        }
+        /* Feature Cards */
+        .features {
+            padding:50px 20px;
+        }
+        .card {
+            border:none;
+            border-radius:12px;
+            box-shadow:0 0 15px rgba(0,0,0,0.08);
+            transition:0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow:0 6px 20px rgba(0,0,0,0.1);
+        }
+        .card i {
+            font-size:40px;
+            color:#4b4ac7;
+            margin-bottom:15px;
+        }
+        .card-title {
+            font-weight:700;
+            margin-bottom:10px;
+        }
+        footer {
+            text-align:center;
+            padding:20px;
+            color:#555;
+            border-top:1px solid #ddd;
+            margin-top:50px;
+            font-size:14px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark px-5">
+        <a class="navbar-brand fw-bold" href="#">StudentMS</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+
+                <!-- Home -->
+                <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+
+                <!-- Login Dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="loginDropdown" role="button" data-bs-toggle="dropdown">
+                        Login
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="loginDropdown">
+                        <li><a class="dropdown-item" href="adminLogin.jsp">Admin Login</a></li>
+                        <li><a class="dropdown-item " href="teacherLogin.jsp">Teacher Login</a></li>
+                        <li><a class="dropdown-item" href="studentLogin.jsp">Student Login</a></li>
+                    </ul>
+                </li>
+
+                <!-- Register Dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="registerDropdown" role="button" data-bs-toggle="dropdown">
+                        Register
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="registerDropdown">
+                        <li><a class="dropdown-item" href="studentRegister.jsp">Student Register</a></li>
+                                <li><a class="dropdown-item" href="teacherRegister.jsp">Teacher Register</a></li>
+                    </ul>
+                </li>
+
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <h1>Online Student Management System</h1>
+        <p>Manage Students, Teachers, Courses, Attendance, Exams and More Easily</p>
+    </div>
+
+    <!-- Features Section -->
+    <div class="features container">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card p-4 text-center">
+                    <i class="fas fa-user-graduate"></i>
+                    <h5 class="card-title">Student Management</h5>
+                    <p>Register, manage and view student profiles and details easily.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-4 text-center">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <h5 class="card-title">Teacher Management</h5>
+                    <p>Manage teachers, assign subjects and track classes efficiently.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-4 text-center">
+                    <i class="fas fa-book"></i>
+                    <h5 class="card-title">Courses & Subjects</h5>
+                    <p>Create courses, assign subjects and manage curriculum details.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-4 text-center">
+                    <i class="fas fa-clipboard-list"></i>
+                    <h5 class="card-title">Attendance Management</h5>
+                    <p>Mark and track attendance for each class and student.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-4 text-center">
+                    <i class="fas fa-pen"></i>
+                    <h5 class="card-title">Marks & Report Cards</h5>
+                    <p>Enter marks and generate report cards for students.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-4 text-center">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h5 class="card-title">Events & Circulars</h5>
+                    <p>View upcoming events, holidays, circulars and announcements.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
